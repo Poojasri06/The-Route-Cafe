@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import Extras from "./components/Extras";
 import Highlights from "./components/Highlights";
 import MenuSection from "./components/MenuSection";
 import Reservation from "./components/Reservation";
@@ -21,6 +22,7 @@ export default function App() {
       <Header count={cart.count} onCart={() => setCartOpen(true)} />
       <main>
         <Hero />
+        <Extras />
         <Highlights />
         <MenuSection cart={cart} onOpenCart={() => setCartOpen(true)} />
         <Reservation />

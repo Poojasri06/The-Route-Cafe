@@ -1,0 +1,27 @@
+// Google reviews, copied word for word. "…" marks text cut off at Google's "More" link.
+// To hide a review, delete its line.
+export const reviews: { name: string; text: string }[] = [
+  { name: "Muhammed Nasir", text: "Recently visited The Route Cafe and had a wonderful experience. The ambience is calm and refreshing, making it a perfect place to relax during a journey. The food was fresh, tasty, and served on time. The staffs were friendly, courteous, …" },
+  { name: "Yash Sharma", text: "Good variety of snacks and food items. Spacious atmosphere with supportive staffs. …" },
+  { name: "Anish", text: "I had a lovely time at The Route Cafe! ☕ The food was really enjoyable, and I appreciate the delicious flavors they offered. The atmosphere was quite pleasant and inviting, making for a nice dining experience. 😌 Service was adequate, though there's some room for improvement. Overall, a good spot to check out! ✨😋 …" },
+  { name: "Arvindh Gunasekar", text: "Not even 1 star as veg roll was not even 1 finger size which cost around 25 rs which is costly than places I went so far. Mojito was good . Please provide food for reasonable price or decrease price as per quantity …" },
+  { name: "Isha Arora", text: "Good food and they have massage chair as well so you can relax while you wait for food! …" },
+  { name: "Sonali S", text: "Good place to halt before the journey ahead, they offer snacks freshly made and clean restrooms! …" },
+  { name: "Priyan Mazhalai", text: "Highway located cafe Offers tasty hot and cold beverages with standard quality. Good hangout and relaxing place during the journey. …" },
+  { name: "VENILRAJ GV", text: "Nice place. Good service. Ample parking. Quality of the food is good. Price is pretty reasonable. …" },
+  { name: "Aravind D", text: "Amazing place to unwind after a long drive, provides massage chair for legs, clean restrooms …" },
+  { name: "Vignesh Palanisamy", text: "I ordered a cake from this cafe and it was absolutely amazing! The cake was homemade, made with fresh ingredients, no chemicals or preservatives — perfect for children and health-conscious people. You can really taste the quality and care …" },
+  { name: "Prabhakaran Clinic", text: "Excellent ambience and ready made food With healthy option ...10/10 …" },
+  { name: "Abhilash PS", text: "Clean and calm vibes. Loved the food too …" },
+  { name: "Yazhini Murugesan", text: "Their homemade pastries, sandwiches and fast food are to yearn for. Especially their tre leches is something we come here for repeatedly. Clean places for families and friends to hangout on the namakkal to trichy …" },
+  { name: "Krish Praveen", text: "Food and atmosphere was good …" },
+  { name: "Anand H", text: "Nice ambience and good taste. Very good place to take a break during long drive. …" },
+  { name: "Ganesan GEE", text: "Everything is good. Not bad …" },
+  { name: "RAJA CATERING", text: "Very high rate. Everything is frozen foods. Coffce is good. But tea very worst Parking: They must avoid frozen foods. And need good Tea Master. …" },
+  { name: "Kirthiga Manohar", text: "Very good service and taste. Well maintained and neat. Prices are also reasonable . Good location …" },
+  { name: "gopi themysterious", text: "I had hazelnut coffee and normal filter coffee. It was really good. Also I liked the ambience. The price is also reasonable. …" },
+  { name: "Banu Chandar", text: "Good …" },
+  { name: "SIVA NATARAJAN JOTHIKANNAN", text: "Home made baking.....Good service keep it up👍 …" },
+  { name: "dhiva karN1992", text: "Super very nice 🙂 …" },
+  { name: "srikanth pandiri", text: "Very polite gesture from the people,nice ambience …" },
+];

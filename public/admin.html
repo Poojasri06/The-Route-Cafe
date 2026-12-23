@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8">
+<link rel="icon" type="image/png" href="./favicon.png"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Route Cafe orders</title>
+<style>body{font:16px system-ui;background:#0e4440;color:#eadccb;max-width:640px;margin:auto;padding:1rem}input,button{font:inherit;padding:.6rem 1rem;border-radius:8px;border:0}button{background:#f5871f;cursor:pointer}article{background:#eadccb;color:#0e4440;padding:1rem;border-radius:12px;margin:1rem 0;white-space:pre-line}.done{opacity:.5}</style>
+<h1>Orders</h1><form><input type="password" placeholder="Admin password" aria-label="Admin password"> <button>Start alerts</button></form><p id="msg"></p><div id="list"></div>
+<script>
+let key="",seen=null,audio,timer;
+const $=s=>document.querySelector(s);
+function beep(){const o=audio.createOscillator();o.connect(audio.destination);o.frequency.value=880;o.start();o.stop(audio.currentTime+.6)}
+async function call(method,body){const r=await fetch("/api/orders",{method,headers:{"x-admin-key":key,"Content-Type":"application/json"},body});const j=await r.json();if(!r.ok)throw Error(j.error);return j}
+async function load(){clearTimeout(timer);try{
+  const orders=await call("GET");
+  const fresh=seen?orders.filter(o=>!seen.has(o.id)):[];
+  seen=new Set(orders.map(o=>o.id));
+  if(fresh.length){beep();if(window.Notification&&Notification.permission==="granted")new Notification("New order from "+fresh[0].name)}
+  $("#list").replaceChildren(...orders.map(o=>{const a=document.createElement("article");a.className=o.done?"done":"";
+    a.textContent=`${o.name} (${o.type}) at ${new Date(o.at).toLocaleTimeString()}\n${o.lines.map(l=>l.qty+" × "+l.name).join("\n")}\nTotal ₹${o.total}\n`;
+    if(!o.done){const b=document.createElement("button");b.textContent="Mark done";b.onclick=()=>call("PATCH",JSON.stringify({id:o.id})).then(load);a.append(b)}return a}));
+  $("#msg").textContent="Watching for orders. Keep this page open.";
+}catch(e){$("#msg").textContent=e.message||"Could not load orders"}timer=setTimeout(load,5000)}
+$("form").onsubmit=e=>{e.preventDefault();key=$("input").value;audio=new AudioContext();if(window.Notification)Notification.requestPermission();load()};
+</script>

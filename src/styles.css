@@ -374,3 +374,34 @@ input, select, textarea { background: #082a27 !important; color: #f5ede0; border
 .btn-primary:hover, .btn-small:hover { background: var(--polish); filter: brightness(1.08); }
 .hero { --orange: #c8924f; --tan: #e2b77c; }
 .veg-dot { background-color: #fff; }
+
+/* Home page strip */
+.extras { padding: 2rem 0; border-block: 3px solid var(--line); background: var(--cream-2); }
+.extras-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; align-items: center; }
+.extras h2 { font-size: 1.35rem; }
+.extras p { margin: 0.3rem 0 0; }
+.status::before { content: ""; display: inline-block; width: 0.7rem; height: 0.7rem; margin-right: 0.5rem; border-radius: 50%; background: #e5786d; }
+.status.open::before { background: #62d58a; }
+.extras-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+.perks { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.perks li { padding: 0.45rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); }
+
+/* Home page polish */
+body { background: #0a302c; }
+.hero { --forest: #0a3b34; }
+.section { background: radial-gradient(ellipse at top, #11463f, #0a302c 70%); }
+.section.alt { background: linear-gradient(180deg, #16514a, #0f3f39); }
+.section-title { text-align: center; }
+.section-title::after { content: ""; display: block; width: 72px; height: 4px; margin: 0.6rem auto 1rem; border-radius: 4px; background: var(--polish); }
+.section-sub { margin-inline: auto; text-align: center; }
+.header { box-shadow: 0 6px 20px #0006; }
+.header .nav a:hover { color: var(--terracotta-d); }
+.extras { background: linear-gradient(90deg, #0f3f39, #17544b, #0f3f39); }
+.extras-row > div:not(.extras-actions) { padding: 1rem 1.2rem; border: 1px solid var(--line); border-top: 4px solid var(--terracotta); border-radius: var(--radius); background: #082a27aa; height: 100%; }
+.extras-actions { justify-content: center; }
+.card, .marquee a, .form, .highlight { box-shadow: 0 10px 24px #0005; }
+.card, .marquee a, .posters a { transition: transform 0.2s, border-color 0.2s; }
+.card:hover, .marquee a:hover, .posters a:hover { transform: translateY(-4px); border-color: var(--terracotta-d); }
+.posters img { border: 3px solid var(--line); border-radius: var(--radius); }
+.photos img { border: 3px solid var(--line); }
+.btn { box-shadow: 0 4px 12px #0004; }

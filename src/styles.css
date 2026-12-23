@@ -362,14 +362,15 @@ img.card-art { width: 104px; flex: none; align-self: stretch; height: 100%; min-
   .marquee ul[aria-hidden] { display: none; }
 }
 
-/* Green and wood finish: decoration only, layout unchanged */
-:root { --wood: repeating-linear-gradient(178deg, #0000 0 9px, #3a1d0c30 10px 11px, #0000 12px 23px), repeating-linear-gradient(90deg, #8a532b 0 138px, #3a1d0c 139px 141px, #9c6234 142px 263px, #3a1d0c 264px 266px); }
-.header { border-bottom: 6px solid; border-image: var(--wood) 6; }
-.footer { border-top: 8px solid; border-image: var(--wood) 8; }
-.section.alt { background: var(--wood); }
-.section.alt .section-title { width: fit-content; margin-inline: auto; margin-bottom: 1.2rem; background: #0b3531; color: #f5ede0; padding: 0.4rem 1.4rem; border-radius: 12px; }
-.section.alt > .container:not(:has(.section-title)) .review-links { margin: 0; }
-.section.alt .btn-ghost { background: #f5ede0; color: #0e4440; }
-.section.dark .photos figure { background: var(--wood); padding: 8px; border-radius: 16px; color: #fff; text-shadow: 0 1px 3px #000; }
-.section.dark .photos img { border-radius: 10px; }
-.marquee a, .menu-grid .card { border-top: 6px solid #8a532b; }
+
+/* Theme: green surfaces with a smooth, polished wood accent (no plank texture) */
+:root { color-scheme: dark; --cream: #0b3531; --cream-2: #0f3f39; --card: #13483f; --espresso: #f0dcbb; --espresso-2: #dcc299; --terracotta: #c8924f; --terracotta-d: #e0ad69; --caramel: #d9a866; --line: #8a6238; --olive: #dcc299;
+  --polish: linear-gradient(135deg, #a9713d, #e2b77c 50%, #b47c45); }
+.header, .footer { background: #082a27; border-color: var(--line); color: var(--espresso); }
+.brand-mark { background: #0b3531; border: 1px solid var(--line); }
+.section-title { color: var(--espresso); }
+input, select, textarea { background: #082a27 !important; color: #f5ede0; border-color: var(--line) !important; }
+.btn-primary, .btn-small, .tab.active, .segmented button.active, .cart-count, .bubble.user, .chat-fab { background: var(--polish); color: #1d1208; }
+.btn-primary:hover, .btn-small:hover { background: var(--polish); filter: brightness(1.08); }
+.hero { --orange: #c8924f; --tan: #e2b77c; }
+.veg-dot { background-color: #fff; }
